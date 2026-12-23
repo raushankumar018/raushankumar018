@@ -1,287 +1,189 @@
+from pathlib import Path
 
-<div align="center">
+readme = r'''<div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:0a0f1e,50:1a1060,100:0a0f1e&height=280&section=header&text=Raushan%20Kumar&fontSize=70&fontColor=00d4ff&animation=fadeIn&fontAlignY=40&desc=Software%20Developer%20%7C%20Java%20%7C%20DSA%20%7C%20Backend%20Engineering&descAlignY=60&descColor=a855f7&stroke=00d4ff&strokeWidth=2"/>
+<!-- Replace this banner URL with your own uploaded GitHub banner if you create one. -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:07111f,45:102a43,100:6d28d9&height=190&section=header&text=RAUSHAN%20KUMAR&fontSize=42&fontColor=67e8f9&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20CSE%20Undergraduate&descAlignY=60&descSize=16" width="100%" alt="Raushan Kumar banner" />
 
-<br/>
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=3000&pause=800&color=00D4FF&center=true&vCenter=true&width=650&height=50&lines=Java+%26+DSA+Enthusiast+%F0%9F%9A%80;Software+Developer+%F0%9F%92%BB;Backend+%26+Full+Stack+Developer+%E2%9A%99%EF%B8%8F;Building+Real+World+Projects+%F0%9F%94%A5;500%2B+DSA+Problems+Solved+%F0%9F%A7%A9)](https://git.io/typing-svg)
-
-<br/>
-
-<a href="https://www.linkedin.com/in/raushan-kumar-189472307/">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-<a href="mailto:shahraushan26@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-<a href="https://leetcode.com/u/Raushanshah07/">
-<img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
-</a>
 <a href="https://github.com/raushankumar018">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1000&color=67E8F9&center=true&vCenter=true&width=650&lines=Building+useful+software+with+code;Full-Stack+Development+%7C+AI+%26+ML;Java+%7C+JavaScript+%7C+Python;Learning%2C+building%2C+and+solving+problems" alt="Typing introduction" />
 </a>
 
-<br/><br/>
+<p>
+  <a href="https://www.linkedin.com/in/raushan-kumar-189472307/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:shahraushan26@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://leetcode.com/u/Raushanshah07/"><img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
+  <a href="https://github.com/raushankumar018"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+</p>
 
-![Profile Views](https://komarev.com/ghpvc/?username=raushankumar018&style=for-the-badge&color=00d4ff&label=PROFILE+VIEWS)
+<img src="https://komarev.com/ghpvc/?username=raushankumar018&style=flat-square&color=0891b2" alt="Profile views" />
 
 </div>
 
 ---
 
-## 👨‍💻 About Me
+## `whoami` — About Me
 
 ```yaml
 name: Raushan Kumar
-education: B.Tech Computer Science Engineering
-university: VFSTR (Vignan's University)
-graduation: June 2027
-location: India
-
-primary_focus:
-  - Software Development
-  - Data Structures & Algorithms
-  - Java Programming
-  - Backend Engineering
-
-currently_learning:
-  - Spring Boot
-  - System Design
-  - Docker
-  - AWS
-
+education: B.Tech in Computer Science and Engineering
+university: Vignan's Foundation for Science, Technology & Research
+graduation: 2027
+role: Full-Stack Developer | Aspiring Software Development Engineer
 interests:
+  - Data Structures and Algorithms
+  - Full-Stack Web Development
+  - Artificial Intelligence and Machine Learning
+  - Backend Engineering
   - Problem Solving
-  - Full Stack Development
-  - Scalable Applications
-  - Artificial Intelligence
-
-career_goal: Software Development Engineer
 ```
 
-- 🎓 Computer Science Engineering undergraduate (2023–2027).
-- 💻 Passionate about building practical software applications.
-- 🧩 Solved 500+ DSA problems across coding platforms.
-- ☕ Focused on Java, OOP and Data Structures & Algorithms.
-- ⚙️ Experienced in developing backend APIs and full-stack applications.
-- 🚀 Interested in scalable systems and software engineering.
+- I build full-stack applications and experiment with practical AI/ML solutions.
+- I enjoy turning ideas into useful products, from backend APIs to responsive interfaces.
+- I practice DSA primarily with **Java** and use **JavaScript** for web development.
+- Currently strengthening my skills in **Spring Boot, cloud technologies, and scalable backend development**.
 
 ---
 
-## 📊 Coding Achievements
+## `tech_stack` — Technologies & Tools
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/DSA%20Problems%20Solved-500%2B-00d4ff?style=for-the-badge&logo=leetcode&logoColor=black"/>
-<img src="https://img.shields.io/badge/LeetCode-240%2B-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
-<img src="https://img.shields.io/badge/CodeChef-2%20Star-8B4513?style=for-the-badge&logo=codechef&logoColor=white"/>
-<img src="https://img.shields.io/badge/HackerRank-3%20Star-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white"/>
+| Languages | Frontend | Backend |
+|:--:|:--:|:--:|
+| Java · Python · JavaScript · C · C# | React · HTML · CSS · Tailwind CSS | Node.js · Express.js · FastAPI · Spring Boot |
+
+| Databases | Cloud & DevOps | Tools |
+|:--:|:--:|:--:|
+| MySQL · MongoDB · SQLite · Firebase | AWS · Docker · Vercel | Git · GitHub · Postman · Figma |
 
 </div>
 
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,python,js,c,cs,react,nodejs,express,fastapi,spring,mysql,mongodb,sqlite,firebase,aws,docker,git,github,postman,figma&perline=10" alt="Technology icons" />
+</p>
+
 ---
 
-## 🛠️ Technical Skills
+## `featured_projects` — Selected Projects
+
+### 01. ThreatForecast — AI-Based Network Attack Forecasting
+**AI/ML · Cybersecurity · Full-Stack**
+
+A network threat forecasting project that analyses network traffic patterns and predicts potential attack behaviour. It combines time-windowed traffic features with a Transformer-based forecasting approach and explainability techniques.
+
+- Processes network traffic data and builds time-windowed feature sequences.
+- Explores multi-step threat forecasting and model explainability.
+- Includes a FastAPI backend and a React-based monitoring interface.
+- Uses MITRE ATT&CK concepts to provide security context.
+
+**Repository:** [raushankumar018/ThreatForecast](https://github.com/raushankumar018/ThreatForecast)
+
+### 02. QWIPO — AI-Powered B2B Inventory & Recommendation Platform
+**React · Node.js · FastAPI · MongoDB · Machine Learning**
+
+A B2B platform concept focused on inventory workflows and product recommendations.
+
+- Developed frontend features and integrated application APIs.
+- Combines React, Node.js/Express, FastAPI, and MongoDB.
+- Explores recommendation approaches such as content-based and collaborative filtering.
+- Integrates AI-assisted features.
+
+**Repository:** [raushankumar018/QWIPO](https://github.com/raushankumar018/QWIPO)
+
+### 03. ClarityNote AI — AI-Powered Notes Assistant
+**React · FastAPI · SQLite · RAG · Local LLMs**
+
+An AI-assisted notes application designed to help users work with their study material.
+
+- React frontend with a FastAPI backend.
+- Uses SQLite for application data.
+- Explores retrieval-augmented generation (RAG) with locally hosted language models.
+
+**Repository:** [raushankumar018/clarityNote-ai](https://github.com/raushankumar018/clarityNote-ai)
+
+### 04. CO-PO — AI-Assisted Outcome Mapping
+**Python · Local LLM · Education Technology**
+
+A tool for supporting course-outcome and program-outcome mapping in an academic setting.
+
+- Uses a locally hosted language model for AI-assisted mapping.
+- Built to support Outcome-Based Education (OBE) workflows.
+- Reported as adopted by the CSE department.
+
+**Repository:** [raushankumar018/CO-PO](https://github.com/raushankumar018/CO-PO)
+
+---
+
+## `problem_solving` — Coding & Problem Solving
 
 <div align="center">
 
-### Programming Languages
-
-<img src="https://skillicons.dev/icons?i=java,python,javascript,c,cs" />
-
-### Frontend Development
-
-<img src="https://skillicons.dev/icons?i=react,html,css,tailwind" />
-
-### Backend Development
-
-<img src="https://skillicons.dev/icons?i=nodejs,express,spring,fastapi" />
-
-### Databases
-
-<img src="https://skillicons.dev/icons?i=mysql,mongodb,sqlite,firebase" />
-
-### Cloud & Developer Tools
-
-<img src="https://skillicons.dev/icons?i=aws,docker,git,github,postman,vscode,idea,figma" />
-
-</div>
-
-### Computer Science Fundamentals
-
-![DSA](https://img.shields.io/badge/Data%20Structures%20%26%20Algorithms-00d4ff?style=for-the-badge)
-![OOP](https://img.shields.io/badge/Object%20Oriented%20Programming-a855f7?style=for-the-badge)
-![DBMS](https://img.shields.io/badge/DBMS-22d3a5?style=for-the-badge)
-![OS](https://img.shields.io/badge/Operating%20Systems-f97316?style=for-the-badge)
-![CN](https://img.shields.io/badge/Computer%20Networks-e11d48?style=for-the-badge)
-
----
-
-## 🚀 Featured Projects
-
-<div align="center">
-
-<table>
-<tr>
-<td width="50%" align="center">
-
-### 🛡️ ThreatForecast
-
-<a href="https://github.com/raushankumar018/ThreatForecast">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=raushankumar018&repo=ThreatForecast&theme=tokyonight&hide_border=true"/>
-</a>
-
-AI-based network attack forecasting using network traffic analysis and Transformer models.
-
-**Tech:** Python, FastAPI, Transformers, React, SHAP
-
-</td>
-<td width="50%" align="center">
-
-### 📦 QWIPO
-
-<a href="https://github.com/raushankumar018/QWIPO">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=raushankumar018&repo=QWIPO&theme=tokyonight&hide_border=true"/>
-</a>
-
-AI-powered B2B inventory and recommendation platform.
-
-**Tech:** React, Node.js, FastAPI, MongoDB, ML
-
-</td>
-</tr>
-
-<tr>
-<td width="50%" align="center">
-
-### 🧠 ClarityNote AI
-
-<a href="https://github.com/raushankumar018/clarityNote-ai">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=raushankumar018&repo=clarityNote-ai&theme=tokyonight&hide_border=true"/>
-</a>
-
-AI-powered document understanding and question-answering application using RAG.
-
-**Tech:** Python, FastAPI, React, SQLite, Ollama
-
-</td>
-<td width="50%" align="center">
-
-### 📚 OBE CO-PO
-
-<a href="https://github.com/raushankumar018/CO-PO">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=raushankumar018&repo=CO-PO&theme=tokyonight&hide_border=true"/>
-</a>
-
-AI-assisted academic outcome mapping and analysis application.
-
-**Tech:** Python, LLM, Data Processing
-
-</td>
-</tr>
-</table>
-
-</div>
-
----
-
-## 🏆 Achievements & Recognition
-
-- 🥇 Winner – CSE Department AI Hackathon.
-- 🚀 Qualifier – Smart India Hackathon Internal Hackathon 2025.
-- 🏅 Finalist – HacXLerate 2025, ByteXL (Team Eagles XL0100).
-- 💻 500+ DSA problems solved across coding platforms.
-- ⭐ 2-Star CodeChef and 3-Star HackerRank.
-
----
-
-## 📈 GitHub Analytics
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=raushankumar018&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0a0f1e&title_color=00d4ff&text_color=7a8bb0&icon_color=a855f7"/>
-
-<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=raushankumar018&theme=tokyonight&hide_border=true&background=0a0f1e&ring=00d4ff&fire=a855f7"/>
-
-<br/><br/>
-
-<img width="45%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=raushankumar018&layout=donut&theme=tokyonight&hide_border=true&bg_color=0a0f1e&title_color=00d4ff"/>
-
-</div>
-
----
-
-## 🧩 LeetCode Profile
-
-<div align="center">
+| Platform | Current reported achievement |
+|:--|:--|
+| LeetCode | 240+ problems solved |
+| DSA practice | 500+ coding problems |
+| CodeChef | 2-Star |
+| HackerRank | 3-Star |
 
 <a href="https://leetcode.com/u/Raushanshah07/">
-<img src="https://leetcard.jacoblin.cool/Raushanshah07?theme=dark&font=JetBrains+Mono&ext=contest&border=0&radius=12" alt="LeetCode Stats"/>
+  <img src="https://leetcard.jacoblin.cool/Raushanshah07?theme=dark&font=Fira%20Code&ext=heatmap" width="75%" alt="LeetCode profile card" />
 </a>
 
 </div>
 
 ---
 
-## 📊 Contribution Activity
+## `achievements` — Highlights
+
+- Qualified in the **Smart India Hackathon (SIH) Internal Hackathon 2025**.
+- Winner — **CSE Department AI Hackathon**.
+- Finalist — **HacXLerate 2025**, ByteXL (Team Eagles XL0100).
+
+---
+
+## `github_analytics` — GitHub Activity
+
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=raushankumar018&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=raushankumar018&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+  <br />
+  <img width="70%" src="https://streak-stats.demolab.com?user=raushankumar018&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+</div>
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=raushankumar018&theme=tokyo-night&hide_border=true" width="95%" alt="GitHub contribution activity graph" />
+</div>
+
+---
+
+## `currently_focusing_on`
+
+- Writing clean, maintainable Java and JavaScript.
+- Building robust REST APIs and full-stack applications.
+- Strengthening DSA, OOP, DBMS, Operating Systems, and Computer Networks.
+- Learning Spring Boot, Docker, and AWS fundamentals.
+- Improving software design, testing, and deployment practices.
+
+---
+
+## `connect` — Let's Connect
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=raushankumar018&theme=tokyo-night&hide_border=true&bg_color=0a0f1e&color=00d4ff&line=a855f7&point=ffffff&area=true" width="100%"/>
+I'm open to connecting with developers, collaborating on projects, and learning from the developer community.
+
+<a href="https://www.linkedin.com/in/raushan-kumar-189472307/"><img src="https://img.shields.io/badge/LinkedIn-Raushan%20Kumar-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn" /></a>
+<a href="mailto:shahraushan26@gmail.com"><img src="https://img.shields.io/badge/Gmail-shahraushan26%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
+<a href="https://github.com/raushankumar018"><img src="https://img.shields.io/badge/GitHub-raushankumar018-181717?style=for-the-badge&logo=github" alt="GitHub" /></a>
 
 </div>
-
----
-
-## 🐍 Contribution Snake
 
 <div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/raushankumar018/raushankumar018/output/github-snake-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/raushankumar018/raushankumar018/output/github-snake.svg"/>
-  <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake.svg"/>
-</picture>
-
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6d28d9,55:102a43,100:07111f&height=110&section=footer" width="100%" alt="Footer" />
 </div>
+'''
 
----
-
-## 🎯 Current Focus – 2027
-
-| Focus Area | Objective |
-|---|---|
-| DSA | Consistent problem solving |
-| Java | Advanced Java and OOP |
-| Backend | Spring Boot and REST APIs |
-| System Design | Core concepts and fundamentals |
-| Cloud | AWS and Docker |
-| Projects | Build production-ready applications |
-| Career | Prepare for Software Development Engineer roles |
-
----
-
-## 🤝 Let's Connect
-
-<div align="center">
-
-<a href="https://www.linkedin.com/in/raushan-kumar-189472307/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="mailto:shahraushan26@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<a href="https://leetcode.com/u/Raushanshah07/">
-<img src="https://img.shields.io/badge/LeetCode-Follow-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
-</a>
-
-<br/><br/>
-
-**Open to Software Engineering Opportunities, Internships & Collaborations.**
-
-</div>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0f1e,50:1a1060,100:0a0f1e&height=120&section=footer"/>
+path = Path("/mnt/data/README.md")
+path.write_text(readme, encoding="utf-8")
+print(f"Created {path} ({len(readme.splitlines())} lines)")

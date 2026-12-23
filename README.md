@@ -1,54 +1,49 @@
+
 <div align="center">
 
-<!-- ANIMATED HEADER -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:0a0f1e,50:1a1060,100:0a0f1e&height=300&section=header&text=Raushan%20Kumar&fontSize=70&fontColor=00d4ff&animation=fadeIn&fontAlignY=40&desc=Java%20Developer%20%7C%20Problem%20Solver%20%7C%20Backend%20Enthusiast&descAlignY=58&descColor=a855f7&stroke=00d4ff&strokeWidth=2"/>
-
-<!-- TYPING SVG -->
-<br/>
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=800&color=00D4FF&center=true&vCenter=true&multiline=false&width=600&height=50&lines=Java+Developer+%F0%9F%9A%80;DSA+Problem+Solver+%F0%9F%A7%A9;Spring+Boot+Learner+%F0%9F%8C%B1;Backend+Enthusiast+%E2%9A%99%EF%B8%8F;Open+Source+Contributor+%F0%9F%94%A5)](https://git.io/typing-svg)
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:0a0f1e,50:1a1060,100:0a0f1e&height=280&section=header&text=Raushan%20Kumar&fontSize=70&fontColor=00d4ff&animation=fadeIn&fontAlignY=40&desc=Software%20Developer%20%7C%20Java%20%7C%20DSA%20%7C%20Backend%20Engineering&descAlignY=60&descColor=a855f7&stroke=00d4ff&strokeWidth=2"/>
 
 <br/>
 
-<!-- SOCIAL BADGES -->
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=3000&pause=800&color=00D4FF&center=true&vCenter=true&width=650&height=50&lines=Java+%26+DSA+Enthusiast+%F0%9F%9A%80;Software+Developer+%F0%9F%92%BB;Backend+%26+Full+Stack+Developer+%E2%9A%99%EF%B8%8F;Building+Real+World+Projects+%F0%9F%94%A5;500%2B+DSA+Problems+Solved+%F0%9F%A7%A9)](https://git.io/typing-svg)
+
+<br/>
+
 <a href="https://www.linkedin.com/in/raushan-kumar-189472307/">
-  <img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
-&nbsp;
 <a href="mailto:shahraushan26@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
-&nbsp;
 <a href="https://leetcode.com/u/Raushanshah07/">
-  <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
+<img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
 </a>
-&nbsp;
 <a href="https://github.com/raushankumar018">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 <br/><br/>
 
-<!-- PROFILE VIEWS -->
 ![Profile Views](https://komarev.com/ghpvc/?username=raushankumar018&style=for-the-badge&color=00d4ff&label=PROFILE+VIEWS)
 
 </div>
 
 ---
 
-## 👋 About Me
-
-<table>
-<tr>
-
-<td width="55%">
-
-### 🚀 Developer Profile
+## 👨‍💻 About Me
 
 ```yaml
 name: Raushan Kumar
-role: Java Backend Developer
-location: Bihar, India
+education: B.Tech Computer Science Engineering
+university: VFSTR (Vignan's University)
+graduation: June 2027
+location: India
+
+primary_focus:
+  - Software Development
+  - Data Structures & Algorithms
+  - Java Programming
+  - Backend Engineering
 
 currently_learning:
   - Spring Boot
@@ -57,310 +52,188 @@ currently_learning:
   - AWS
 
 interests:
-  - DSA
-  - Backend Development
-  - Open Source
+  - Problem Solving
+  - Full Stack Development
+  - Scalable Applications
+  - Artificial Intelligence
 
-goal:
-  - Crack SDE Role
+career_goal: Software Development Engineer
 ```
 
-### ⚡ Quick Facts
-
-🧩 Solving DSA Problems Daily
-
-💻 Building Backend Applications
-
-🌱 Learning Cloud & DevOps
-
-🚀 Passionate About Problem Solving
-
-</td>
-
-<td width="45%" align="center">
-
-<img width="100%" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"/>
-
-<br><br>
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=raushankumar018&theme=tokyonight"/>
-
-</td>
-
-</tr>
-</table>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
+- 🎓 Computer Science Engineering undergraduate (2023–2027).
+- 💻 Passionate about building practical software applications.
+- 🧩 Solved 500+ DSA problems across coding platforms.
+- ☕ Focused on Java, OOP and Data Structures & Algorithms.
+- ⚙️ Experienced in developing backend APIs and full-stack applications.
+- 🚀 Interested in scalable systems and software engineering.
 
 ---
 
-<!-- STATS AT A GLANCE -->
-## ⚡ At a Glance
+## 📊 Coding Achievements
 
 <div align="center">
 
-<table>
-<tr>
-<td align="center">
-<img src="https://img.shields.io/badge/LeetCode%20Problems-350%2B-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
-</td>
-<td align="center">
-<img src="https://img.shields.io/badge/GitHub%20Repos-12%2B-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</td>
-<td align="center">
-<img src="https://img.shields.io/badge/Projects%20Built-8%2B-00d4ff?style=for-the-badge&logo=rocket&logoColor=black"/>
-</td>
-<td align="center">
-<img src="https://img.shields.io/badge/Day%20Streak-45%2B-a855f7?style=for-the-badge&logo=duolingo&logoColor=white"/>
-</td>
-</tr>
-</table>
-
-</div>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
-
----
-
-<!-- TECH STACK -->
-## 🚀 Tech Arsenal
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=java,spring,nodejs,express,mysql,mongodb,androidstudio,docker,aws,git,github,postman,vscode,html,css,javascript&theme=dark" />
-
-</div>
-
-<br>
-
-<table align="center">
-<tr>
-<td align="center" width="33%">
-
-### 💻 Languages
-
-```text
-☕ Java
-⚡ JavaScript
-🌐 HTML5
-🎨 CSS3
-🗄️ SQL
-```
-
-</td>
-
-<td align="center" width="33%">
-
-### ⚙️ Backend
-
-```text
-🍃 Spring Boot
-🟢 Node.js
-🚀 Express.js
-🔌 REST APIs
-📦 JDBC
-```
-
-</td>
-
-<td align="center" width="33%">
-
-### 📱 Mobile
-
-```text
-🤖 Android
-📲 Android Studio
-📄 XML
-☕ Java Android
-```
-
-</td>
-</tr>
-</table>
-
-<br>
-
-<table align="center">
-<tr>
-<td align="center" width="33%">
-
-### 🗄️ Databases
-
-```text
-🐬 MySQL
-🍃 MongoDB
-📊 DBMS
-```
-
-</td>
-
-<td align="center" width="33%">
-
-### ☁️ DevOps
-
-```text
-🐳 Docker
-☁️ AWS
-🔄 CI/CD
-```
-
-</td>
-
-<td align="center" width="33%">
-
-### 🛠️ Tools
-
-```text
-🐙 GitHub
-🌿 Git
-📮 Postman
-💻 VS Code
-🧠 IntelliJ IDEA
-```
-
-</td>
-</tr>
-</table>
-
-<br>
-
-<div align="center">
-
-### 📚 Computer Science Fundamentals
-
-<img src="https://img.shields.io/badge/Data%20Structures%20%26%20Algorithms-00d4ff?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/OOP-a855f7?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/DBMS-22d3a5?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Operating%20Systems-f97316?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Computer%20Networks-e11d48?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/System%20Design-6366f1?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/DSA%20Problems%20Solved-500%2B-00d4ff?style=for-the-badge&logo=leetcode&logoColor=black"/>
+<img src="https://img.shields.io/badge/LeetCode-240%2B-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
+<img src="https://img.shields.io/badge/CodeChef-2%20Star-8B4513?style=for-the-badge&logo=codechef&logoColor=white"/>
+<img src="https://img.shields.io/badge/HackerRank-3%20Star-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white"/>
 
 </div>
 
 ---
 
-### ⚡ Currently Learning
+## 🛠️ Technical Skills
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=spring,docker,aws" />
+### Programming Languages
 
-```text
-🔄 Spring Boot Advanced Concepts
-🔄 Docker & Containerization
-🔄 AWS Cloud Services
-🔄 System Design
-```
+<img src="https://skillicons.dev/icons?i=java,python,javascript,c,cs" />
 
-</div>
+### Frontend Development
 
-<!-- GITHUB ANALYTICS -->
-## 📊 GitHub Analytics
+<img src="https://skillicons.dev/icons?i=react,html,css,tailwind" />
 
-<div align="center">
+### Backend Development
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=raushankumar018&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0a0f1e&title_color=00d4ff&text_color=7a8bb0&icon_color=a855f7&ring_color=00d4ff"/>
-<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=raushankumar018&theme=tokyonight&hide_border=true&background=0a0f1e&currStreakLabelColor=00d4ff&sideLabels=7a8bb0&fire=a855f7&ring=00d4ff&currStreakNum=ffffff"/>
+<img src="https://skillicons.dev/icons?i=nodejs,express,spring,fastapi" />
 
-<br/><br/>
+### Databases
 
-<img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=raushankumar018&layout=donut&theme=tokyonight&hide_border=true&bg_color=0a0f1e&title_color=00d4ff&text_color=7a8bb0"/>
+<img src="https://skillicons.dev/icons?i=mysql,mongodb,sqlite,firebase" />
+
+### Cloud & Developer Tools
+
+<img src="https://skillicons.dev/icons?i=aws,docker,git,github,postman,vscode,idea,figma" />
 
 </div>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
+### Computer Science Fundamentals
+
+![DSA](https://img.shields.io/badge/Data%20Structures%20%26%20Algorithms-00d4ff?style=for-the-badge)
+![OOP](https://img.shields.io/badge/Object%20Oriented%20Programming-a855f7?style=for-the-badge)
+![DBMS](https://img.shields.io/badge/DBMS-22d3a5?style=for-the-badge)
+![OS](https://img.shields.io/badge/Operating%20Systems-f97316?style=for-the-badge)
+![CN](https://img.shields.io/badge/Computer%20Networks-e11d48?style=for-the-badge)
 
 ---
 
-<!-- LEETCODE -->
-## 🏆 LeetCode Stats
-
-<div align="center">
-
-<img src="https://leetcard.jacoblin.cool/Raushanshah07?theme=dark&font=JetBrains+Mono&ext=contest&border=0&radius=12" alt="LeetCode Stats"/>
-
-</div>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
-
----
-
-<!-- FEATURED PROJECTS -->
 ## 🚀 Featured Projects
 
 <div align="center">
 
 <table>
 <tr>
+<td width="50%" align="center">
 
-<td width="33%" align="center">
-<a href="https://github.com/raushankumar018">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=raushankumar018&repo=expenspher&theme=tokyonight&hide_border=true&bg_color=0a0f1e&title_color=00d4ff&text_color=7a8bb0&icon_color=a855f7" alt="EXPENSPHER"/>
+### 🛡️ ThreatForecast
+
+<a href="https://github.com/raushankumar018/ThreatForecast">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=raushankumar018&repo=ThreatForecast&theme=tokyonight&hide_border=true"/>
 </a>
 
-**💰 EXPENSPHER**
+AI-based network attack forecasting using network traffic analysis and Transformer models.
 
-Personal Finance Tracker — monitor income, expenses & savings with clean dashboards.
-
-![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![Express](https://img.shields.io/badge/-Express-000000?style=flat-square&logo=express&logoColor=white)
+**Tech:** Python, FastAPI, Transformers, React, SHAP
 
 </td>
+<td width="50%" align="center">
 
-<td width="33%" align="center">
-<a href="https://github.com/raushankumar018">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=raushankumar018&repo=simon-says&theme=tokyonight&hide_border=true&bg_color=0a0f1e&title_color=a855f7&text_color=7a8bb0&icon_color=00d4ff" alt="Simon Says"/>
+### 📦 QWIPO
+
+<a href="https://github.com/raushankumar018/QWIPO">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=raushankumar018&repo=QWIPO&theme=tokyonight&hide_border=true"/>
 </a>
 
-**🎮 Simon Says**
+AI-powered B2B inventory and recommendation platform.
 
-Classic memory game with increasing difficulty, animations & high score tracking.
-
-![HTML](https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/-CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![JS](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+**Tech:** React, Node.js, FastAPI, MongoDB, ML
 
 </td>
+</tr>
 
-<td width="33%" align="center">
-<a href="https://github.com/raushankumar018">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=raushankumar018&repo=portfolio&theme=tokyonight&hide_border=true&bg_color=0a0f1e&title_color=22d3a5&text_color=7a8bb0&icon_color=a855f7" alt="Portfolio"/>
+<tr>
+<td width="50%" align="center">
+
+### 🧠 ClarityNote AI
+
+<a href="https://github.com/raushankumar018/clarityNote-ai">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=raushankumar018&repo=clarityNote-ai&theme=tokyonight&hide_border=true"/>
 </a>
 
-**🌐 Portfolio**
+AI-powered document understanding and question-answering application using RAG.
 
-Personal website showcasing projects, skills & experience with responsive design.
-
-![HTML](https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/-CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![JS](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+**Tech:** Python, FastAPI, React, SQLite, Ollama
 
 </td>
+<td width="50%" align="center">
 
+### 📚 OBE CO-PO
+
+<a href="https://github.com/raushankumar018/CO-PO">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=raushankumar018&repo=CO-PO&theme=tokyonight&hide_border=true"/>
+</a>
+
+AI-assisted academic outcome mapping and analysis application.
+
+**Tech:** Python, LLM, Data Processing
+
+</td>
 </tr>
 </table>
 
 </div>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
+---
+
+## 🏆 Achievements & Recognition
+
+- 🥇 Winner – CSE Department AI Hackathon.
+- 🚀 Qualifier – Smart India Hackathon Internal Hackathon 2025.
+- 🏅 Finalist – HacXLerate 2025, ByteXL (Team Eagles XL0100).
+- 💻 500+ DSA problems solved across coding platforms.
+- ⭐ 2-Star CodeChef and 3-Star HackerRank.
 
 ---
 
-<!-- CONTRIBUTION GRAPH -->
-## 📈 Contribution Activity
+## 📈 GitHub Analytics
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=raushankumar018&theme=tokyo-night&hide_border=true&bg_color=0a0f1e&color=00d4ff&line=a855f7&point=ffffff&area=true&area_color=00d4ff" width="100%"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=raushankumar018&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0a0f1e&title_color=00d4ff&text_color=7a8bb0&icon_color=a855f7"/>
+
+<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=raushankumar018&theme=tokyonight&hide_border=true&background=0a0f1e&ring=00d4ff&fire=a855f7"/>
+
+<br/><br/>
+
+<img width="45%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=raushankumar018&layout=donut&theme=tokyonight&hide_border=true&bg_color=0a0f1e&title_color=00d4ff"/>
 
 </div>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
+---
+
+## 🧩 LeetCode Profile
+
+<div align="center">
+
+<a href="https://leetcode.com/u/Raushanshah07/">
+<img src="https://leetcard.jacoblin.cool/Raushanshah07?theme=dark&font=JetBrains+Mono&ext=contest&border=0&radius=12" alt="LeetCode Stats"/>
+</a>
+
+</div>
 
 ---
 
-<!-- CONTRIBUTION SNAKE -->
+## 📊 Contribution Activity
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=raushankumar018&theme=tokyo-night&hide_border=true&bg_color=0a0f1e&color=00d4ff&line=a855f7&point=ffffff&area=true" width="100%"/>
+
+</div>
+
+---
+
 ## 🐍 Contribution Snake
 
 <div align="center">
@@ -368,72 +241,47 @@ Personal website showcasing projects, skills & experience with responsive design
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/raushankumar018/raushankumar018/output/github-snake-dark.svg"/>
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/raushankumar018/raushankumar018/output/github-snake.svg"/>
-  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake.svg"/>
+  <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake.svg"/>
 </picture>
 
 </div>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
+---
+
+## 🎯 Current Focus – 2027
+
+| Focus Area | Objective |
+|---|---|
+| DSA | Consistent problem solving |
+| Java | Advanced Java and OOP |
+| Backend | Spring Boot and REST APIs |
+| System Design | Core concepts and fundamentals |
+| Cloud | AWS and Docker |
+| Projects | Build production-ready applications |
+| Career | Prepare for Software Development Engineer roles |
 
 ---
 
-<!-- 2025 GOALS -->
-## 🎯 2025 Goals
-
-<div align="center">
-
-| Goal | Status |
-|------|--------|
-| ✅ Start DSA journey on LeetCode | `Completed` |
-| 🔄 Solve 500+ LeetCode Problems | `In Progress` |
-| 🔄 Master Spring Boot & REST APIs | `In Progress` |
-| ⏳ Build & deploy Full Stack project | `Upcoming` |
-| ⏳ Learn Docker & AWS fundamentals | `Upcoming` |
-| ⏳ Crack SDE role | `Target` |
-| ⏳ Contribute to Open Source | `Target` |
-
-</div>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
-
----
-
-<!-- TROPHY -->
-## 🏅 GitHub Trophies
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=raushankumar018&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&column=6" width="100%"/>
-
-</div>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
-
----
-
-<!-- CONNECT -->
 ## 🤝 Let's Connect
 
 <div align="center">
 
 <a href="https://www.linkedin.com/in/raushan-kumar-189472307/">
-  <img src="https://img.shields.io/badge/Let's%20connect%20on%20LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
-&nbsp;
+
 <a href="mailto:shahraushan26@gmail.com">
-  <img src="https://img.shields.io/badge/Drop%20me%20a%20mail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+<img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<a href="https://leetcode.com/u/Raushanshah07/">
+<img src="https://img.shields.io/badge/LeetCode-Follow-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
 </a>
 
 <br/><br/>
 
-```
-╔══════════════════════════════════════════╗
-║   Open to internships & collaborations  ║
-║   Let's build something amazing! 🚀     ║
-╚══════════════════════════════════════════╝
-```
+**Open to Software Engineering Opportunities, Internships & Collaborations.**
 
 </div>
 
-<!-- ANIMATED FOOTER -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0f1e,50:1a1060,100:0a0f1e&height=120&section=footer&fontColor=00d4ff"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0f1e,50:1a1060,100:0a0f1e&height=120&section=footer"/>
